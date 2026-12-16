@@ -36,7 +36,7 @@ Si usas Mercury, no tienes que descargar nada: Claude te abre un archivito donde
 
 **Sabrás que funcionó cuando** se abra en tu navegador una página como la de abajo, con tus herramientas y lo que puedes ahorrar.
 
-Tus datos bancarios no salen de tu compu: se guardan en la carpeta `work/`, que nunca se sube a ningún lado.
+**Qué pasa con tus datos.** Tus archivos y el reporte se guardan en la carpeta `work/` de tu compu, y git no la sube. Claude sí lee tus movimientos para hacer el análisis, y lo que Claude lee llega a Anthropic, la empresa que lo hace. Antes de empezar, tapa tu número de cuenta y tu dirección, y haz la primera prueba con el ejemplo inventado que está en `examples/`.
 
 ## Así se ve
 

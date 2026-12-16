@@ -44,6 +44,10 @@ person answers once instead of being drip-fed questions. Adapt the wording to th
 >    Tell me what you have and I'll walk you through getting it.
 > 6. **How far back?** I recommend 12 months: that's how yearly renewals show up. 6 is the
 >    minimum. Your call.
+>
+> Before you send me anything: I read your transactions to build the report, so they reach
+> Anthropic, the company that makes me. Cover your account number and address first. If you'd
+> rather see how it works, we can start with the made-up example.
 
 Wait for the answers. If something is missing, ask only for that. If they don't know how to
 get their transactions out of their bank, help with that bank specifically (search its help
@@ -150,8 +154,9 @@ python3 -m menos_suscripciones render work/diagnosis.json --scan work/scan.json 
 open work/report.html
 ```
 
-If the session can publish artifacts, publish `work/report.html` as a private page and share
-the link. In chat, three lines: what they pay per month today, what they can cut (and over a
+The report stays on the person's computer. Publish `work/report.html` as a private page only if
+they ask for a link, and tell them first that it uploads their report to their Claude account.
+In chat, three lines: what they pay per month today, what they can cut (and over a
 year), and the first action with a date.
 
 `work/` is in `.gitignore`: bank data lives there and is never committed.
