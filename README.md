@@ -1,6 +1,6 @@
 [Español](README.es.md) · **English**
 
-![Fewer subscriptions](assets/banner-en.png)
+![Fewer subscriptions](assets/banner-en.gif)
 
 # Menos suscripciones (Fewer subscriptions)
 
