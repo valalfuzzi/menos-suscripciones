@@ -36,7 +36,7 @@ If you bank with Mercury, you can skip the download: Claude opens a small file w
 
 **You'll know it worked when** a page like the one below opens in your browser, with your tools and what you can save.
 
-Your bank data stays on your computer: it's saved in the `work/` folder, which is never uploaded anywhere.
+**What happens to your data.** Your files and the report are saved in the `work/` folder on your computer, and git doesn't upload it. Claude does read your transactions to do the analysis, and whatever Claude reads reaches Anthropic, the company that makes it. Before you start, cover your account number and address, and do a first run with the made-up example in `examples/`.
 
 ## See it in action
 
